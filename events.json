@@ -1,0 +1,391 @@
+{
+ "updated": "2026-12-26",
+ "events": [
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2026-12-26",
+   "time": "17:00",
+   "ja": "バンテリンドーム：ENHYPEN ライブ",
+   "en": "Vantelin Dome: ENHYPEN live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2026-12-27",
+   "time": "16:00",
+   "ja": "バンテリンドーム：ENHYPEN ライブ",
+   "en": "Vantelin Dome: ENHYPEN live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2026-12-31",
+   "time": "13:00",
+   "ja": "バンテリンドーム：超RIZIN.6",
+   "en": "Vantelin Dome: RIZIN martial arts",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-01-04",
+   "to": "2027-01-05",
+   "time": "18:00",
+   "ja": "バンテリンドーム：ブルーノ・マーズ ライブ",
+   "en": "Vantelin Dome: Bruno Mars live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-01-09",
+   "time": "17:00",
+   "ja": "バンテリンドーム：Number_i ライブ",
+   "en": "Vantelin Dome: Number_i live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-01-10",
+   "time": "12:30",
+   "ja": "バンテリンドーム：Number_i ライブ",
+   "en": "Vantelin Dome: Number_i live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-01-10",
+   "time": "19:00",
+   "ja": "バンテリンドーム：Number_i ライブ",
+   "en": "Vantelin Dome: Number_i live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-01-11",
+   "time": "17:00",
+   "ja": "バンテリンドーム：Number_i ライブ",
+   "en": "Vantelin Dome: Number_i live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-02-13",
+   "to": "2027-02-14",
+   "time": "10:00",
+   "ja": "バンテリンドーム：わんにゃんドーム2027",
+   "en": "Vantelin Dome: Pet festival",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-02-20",
+   "to": "2027-02-21",
+   "time": "17:00",
+   "ja": "バンテリンドーム：TOMORROW X TOGETHER ライブ",
+   "en": "Vantelin Dome: TOMORROW X TOGETHER live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-02-24",
+   "to": "2027-02-25",
+   "time": "18:00",
+   "ja": "バンテリンドーム：＝LOVE ライブ",
+   "en": "Vantelin Dome: =LOVE live",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-02-27",
+   "time": "14:00",
+   "ja": "バンテリンドーム：オープン戦 中日 対 広島",
+   "en": "Vantelin Dome: baseball, Dragons vs Carp",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "ナゴヤドーム前矢田",
+   "from": "2027-02-28",
+   "time": "13:30",
+   "ja": "バンテリンドーム：オープン戦 中日 対 広島",
+   "en": "Vantelin Dome: baseball, Dragons vs Carp",
+   "src": "https://www.nagoya-dome.co.jp/enjoy/"
+  },
+  {
+   "st": "名城公園",
+   "from": "2026-12-26",
+   "to": "2026-12-27",
+   "time": "14:05",
+   "ja": "IGアリーナ：バスケ 名古屋D 対 大阪",
+   "en": "IG Arena: basketball, Nagoya D vs Osaka",
+   "src": "https://www.ig-arena.jp/events/"
+  },
+  {
+   "st": "名城公園",
+   "from": "2026-12-30",
+   "time": "14:05",
+   "ja": "IGアリーナ：バスケ 名古屋D 対 島根",
+   "en": "IG Arena: basketball, Nagoya D vs Shimane",
+   "src": "https://www.ig-arena.jp/events/"
+  },
+  {
+   "st": "名城公園",
+   "from": "2027-01-09",
+   "time": "16:00",
+   "ja": "IGアリーナ：平井 大 ライブ",
+   "en": "IG Arena: Hirai Dai live",
+   "src": "https://eplus.jp/sf/venue/4620050"
+  },
+  {
+   "st": "名城公園",
+   "from": "2027-01-10",
+   "time": "15:00",
+   "ja": "IGアリーナ：平井 大 ライブ",
+   "en": "IG Arena: Hirai Dai live",
+   "src": "https://eplus.jp/sf/venue/4620050"
+  },
+  {
+   "st": "名城公園",
+   "from": "2027-01-15",
+   "to": "2027-01-17",
+   "ja": "IGアリーナ：Bリーグ オールスター",
+   "en": "IG Arena: B.LEAGUE All-Star Weekend",
+   "src": "https://www.bleague.jp/news_detail/id=667643"
+  },
+  {
+   "st": "笠寺",
+   "from": "2026-12-26",
+   "time": "17:00",
+   "ja": "日本ガイシホール：マカロニえんぴつ ライブ",
+   "en": "NGK Hall: Macaroni Enpitsu live",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-01-05",
+   "to": "2027-01-06",
+   "time": "18:30",
+   "ja": "日本ガイシホール：宮本浩次 ライブ",
+   "en": "NGK Hall: Hiroji Miyamoto live",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-01-09",
+   "time": "16:00",
+   "ja": "日本ガイシホール：高嶋ちさ子のザワつく！昭和歌謡祭",
+   "en": "NGK Hall: Chisako Takashima concert",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-01-10",
+   "time": "16:00",
+   "ja": "日本ガイシホール：高嶋ちさ子のザワつく！音楽会",
+   "en": "NGK Hall: Chisako Takashima concert",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-01-13",
+   "to": "2027-01-14",
+   "time": "19:00",
+   "ja": "日本ガイシホール：Saucy Dog ライブ",
+   "en": "NGK Hall: Saucy Dog live",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-01-17",
+   "time": "14:00",
+   "ja": "日本ガイシホール：マーチング＆バトン・ウェーブ",
+   "en": "NGK Hall: marching and baton show",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-01-24",
+   "time": "10:00",
+   "ja": "日本ガイシホール：インドアソフトテニス大会",
+   "en": "NGK Hall: indoor soft tennis",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-01-30",
+   "to": "2027-01-31",
+   "time": "09:05",
+   "ja": "日本ガイシホール：アーチェリー AICHI SHOOT",
+   "en": "NGK Hall: archery, AICHI SHOOT",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-02-13",
+   "time": "14:00",
+   "ja": "日本ガイシホール：バトントワーリング選手権",
+   "en": "NGK Hall: baton twirling",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-02-14",
+   "time": "10:00",
+   "ja": "日本ガイシホール：バトントワーリング選手権",
+   "en": "NGK Hall: baton twirling",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-02-21",
+   "time": "10:00",
+   "ja": "日本ガイシホール：南区民まつり2027冬",
+   "en": "NGK Hall: Minami Ward festival",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-02-23",
+   "time": "18:00",
+   "ja": "日本ガイシホール：東京スカパラダイスオーケストラ ライブ",
+   "en": "NGK Hall: Tokyo Ska Paradise Orchestra live",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "笠寺",
+   "from": "2027-02-27",
+   "to": "2027-02-28",
+   "time": "15:35",
+   "ja": "日本ガイシホール：バスケ FE名古屋 対 福井",
+   "en": "NGK Hall: basketball, FE Nagoya vs Fukui",
+   "src": "https://www.nespa.or.jp/hall/event/concert.html"
+  },
+  {
+   "st": "金城ふ頭",
+   "from": "2026-12-27",
+   "ja": "ポートメッセなごや：カーミュージックイベント",
+   "en": "Port Messe Nagoya: car music event",
+   "src": "https://portmesse.com/"
+  },
+  {
+   "st": "金城ふ頭",
+   "from": "2027-01-09",
+   "to": "2027-01-10",
+   "ja": "ポートメッセなごや：冬スポ!! WINTER SPORTS FESTA",
+   "en": "Port Messe Nagoya: Winter Sports Festa",
+   "src": "https://portmesse.com/"
+  },
+  {
+   "st": "金城ふ頭",
+   "from": "2027-01-16",
+   "to": "2027-01-17",
+   "ja": "ポートメッセなごや：クリエーターズマーケット（18:00まで）",
+   "en": "Port Messe Nagoya: Creators Market (until 18:00)",
+   "src": "https://www.creatorsmarket.com/event/"
+  },
+  {
+   "st": "金城ふ頭",
+   "from": "2027-01-27",
+   "to": "2027-01-29",
+   "ja": "ポートメッセなごや：AI・DX総合展",
+   "en": "Port Messe Nagoya: AI & DX expo",
+   "src": "https://portmesse.com/"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2026-12-27",
+   "time": "13:00",
+   "ja": "Zepp Nagoya：TRUST NIGHT 2026",
+   "en": "Zepp Nagoya: TRUST NIGHT 2026",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2026-12-29",
+   "time": "18:00",
+   "ja": "Zepp Nagoya：BANTY FOOT ライブ",
+   "en": "Zepp Nagoya: BANTY FOOT live",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2026-12-31",
+   "time": "22:00",
+   "ja": "Zepp Nagoya：lynch. ライブ",
+   "en": "Zepp Nagoya: lynch. live",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2027-01-08",
+   "time": "19:00",
+   "ja": "Zepp Nagoya：go!go!vanillas ライブ",
+   "en": "Zepp Nagoya: go!go!vanillas live",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2027-01-09",
+   "time": "17:00",
+   "ja": "Zepp Nagoya：go!go!vanillas ライブ",
+   "en": "Zepp Nagoya: go!go!vanillas live",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2027-02-14",
+   "time": "17:00",
+   "ja": "Zepp Nagoya：MONKEY MAJIK ライブ",
+   "en": "Zepp Nagoya: MONKEY MAJIK live",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2027-02-16",
+   "time": "19:00",
+   "ja": "Zepp Nagoya：Paledusk ライブ",
+   "en": "Zepp Nagoya: Paledusk live",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "ささしまライブ",
+   "from": "2027-02-18",
+   "time": "19:00",
+   "ja": "Zepp Nagoya：Chilli Beans. ライブ",
+   "en": "Zepp Nagoya: Chilli Beans. live",
+   "src": "https://eplus.jp/sf/venue/4500050/events"
+  },
+  {
+   "st": "名古屋港",
+   "from": "2026-12-26",
+   "to": "2027-01-03",
+   "time": "14:30",
+   "ja": "名古屋港水族館：ダイバーの水中解説",
+   "en": "Port of Nagoya Aquarium: diver talk",
+   "src": "https://nagoyaaqua.jp/"
+  },
+  {
+   "st": "長島温泉",
+   "from": "2026-10-17",
+   "to": "2027-05-31",
+   "ja": "なばなの里：イルミネーション",
+   "en": "Nabana no Sato: illuminations",
+   "except": [
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "src": "https://www.kankomie.or.jp/report/1627"
+  },
+  {
+   "st": "栄",
+   "from": "2026-12-26",
+   "to": "2027-02-28",
+   "time": "08:30",
+   "ja": "オアシス21：オーガニック朝市村",
+   "en": "Oasis 21: organic morning market",
+   "dow": 6,
+   "except": [
+    "2027-01-02"
+   ],
+   "src": "https://www.sakaepark.co.jp/events/1381/"
+  }
+ ]
+}
