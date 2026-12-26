@@ -260,10 +260,35 @@
   },
   {
    "st": "金城ふ頭",
+   "from": "2026-12-26",
+   "to": "2026-12-27",
+   "time": "10:00",
+   "ja": "ポートメッセなごや：ミネラルフェスタ",
+   "en": "Port Messe Nagoya: mineral fair",
+   "src": "https://mineralfesta.info/nagoya/"
+  },
+  {
+   "st": "金城ふ頭",
+   "from": "2026-12-26",
+   "time": "17:00",
+   "ja": "ポートメッセなごや：山下智久 ライブ",
+   "en": "Port Messe Nagoya: Tomohisa Yamashita live",
+   "src": "https://tomohisayamashita.com/news/detail/461"
+  },
+  {
+   "st": "金城ふ頭",
    "from": "2026-12-27",
-   "ja": "ポートメッセなごや：カーミュージックイベント",
-   "en": "Port Messe Nagoya: car music event",
-   "src": "https://portmesse.com/"
+   "ja": "ポートメッセなごや：Hazky カーミュージックイベント",
+   "en": "Port Messe Nagoya: Hazky Car Music Event",
+   "src": "https://portmesse.com/events"
+  },
+  {
+   "st": "金城ふ頭",
+   "from": "2026-12-27",
+   "time": "15:00",
+   "ja": "ポートメッセなごや：山下智久 ライブ",
+   "en": "Port Messe Nagoya: Tomohisa Yamashita live",
+   "src": "https://tomohisayamashita.com/news/detail/461"
   },
   {
    "st": "金城ふ頭",
@@ -303,7 +328,7 @@
    "time": "18:00",
    "ja": "Zepp Nagoya：BANTY FOOT ライブ",
    "en": "Zepp Nagoya: BANTY FOOT live",
-   "src": "https://eplus.jp/sf/venue/4500050/events"
+   "src": "https://eplus.jp/sf/detail/4520720001-P0030001"
   },
   {
    "st": "ささしまライブ",
@@ -356,11 +381,19 @@
   {
    "st": "名古屋港",
    "from": "2026-12-26",
+   "to": "2027-01-17",
+   "ja": "名古屋港水族館：干支展「未（ひつじ）」",
+   "en": "Port of Nagoya Aquarium: Year of the Sheep display",
+   "src": "https://nagoyaaqua.jp/news/news/32192/"
+  },
+  {
+   "st": "名古屋港",
+   "from": "2026-12-26",
    "to": "2027-01-03",
    "time": "14:30",
    "ja": "名古屋港水族館：ダイバーの水中解説",
    "en": "Port of Nagoya Aquarium: diver talk",
-   "src": "https://nagoyaaqua.jp/"
+   "src": "https://nagoyaaqua.jp/wp/wp-content/uploads/2026/07/%E6%97%A5_2026.12.26-2027.01.03%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%EF%BC%882026815.pdf"
   },
   {
    "st": "長島温泉",
@@ -375,6 +408,24 @@
    "src": "https://www.kankomie.or.jp/report/1627"
   },
   {
+   "st": "長島温泉",
+   "from": "2026-12-26",
+   "to": "2027-02-28",
+   "ja": "ナガシマスパーランド：逃走中 VR",
+   "en": "Nagashima Spa Land: Run for Money VR",
+   "except": [
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-25",
+    "2027-01-26",
+    "2027-01-27",
+    "2027-01-28",
+    "2027-01-29"
+   ],
+   "src": "https://www.kankomie.or.jp/activity/2583"
+  },
+  {
    "st": "栄",
    "from": "2026-12-26",
    "to": "2027-02-28",
@@ -386,6 +437,46 @@
     "2027-01-02"
    ],
    "src": "https://www.sakaepark.co.jp/events/1381/"
+  },
+  {
+   "st": "栄",
+   "from": "2026-12-30",
+   "ja": "オアシス21：オーガニック朝市村（年末の回）",
+   "en": "Oasis 21: organic morning market (year-end)",
+   "src": "https://www.sakaepark.co.jp/events/1381/"
+  },
+  {
+   "st": "豊田市",
+   "from": "2026-12-26",
+   "ja": "豊田スタジアム：とよた元気まつり",
+   "en": "Toyota Stadium: Toyota Genki Festival",
+   "src": "https://www.tourismtoyota.jp/events/calendar/2026-12-01/"
+  },
+  {
+   "st": "犬山",
+   "from": "2026-12-26",
+   "to": "2027-02-28",
+   "ja": "犬山城下町：犬山春待ちめぐり",
+   "en": "Inuyama Castle Town: winter food and kimono walk",
+   "src": "https://inuyama.gr.jp/event/detail/17/"
+  },
+  {
+   "st": "犬山",
+   "from": "2026-12-26",
+   "to": "2026-12-27",
+   "time": "17:00",
+   "ja": "犬山・善師野：INUYAMA YOI NO MICHI",
+   "en": "Inuyama (Zenjino): Yoi no Michi night event",
+   "src": "https://inuyama.gr.jp/event/detail/30/"
+  },
+  {
+   "st": "犬山",
+   "from": "2027-01-01",
+   "to": "2027-01-03",
+   "time": "17:00",
+   "ja": "犬山・善師野：INUYAMA YOI NO MICHI",
+   "en": "Inuyama (Zenjino): Yoi no Michi night event",
+   "src": "https://inuyama.gr.jp/event/detail/30/"
   }
  ]
 }
