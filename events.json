@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "events": [
-  {
-   "st": "ナゴヤドーム前矢田",
-   "from": "2026-12-26",
-   "time": "17:00",
-   "ja": "バンテリンドーム：ENHYPEN ライブ",
-   "en": "Vantelin Dome: ENHYPEN live",
-   "src": "https://www.nagoya-dome.co.jp/enjoy/"
-  },
-  {
-   "st": "ナゴヤドーム前矢田",
-   "from": "2026-12-27",
-   "time": "16:00",
-   "ja": "バンテリンドーム：ENHYPEN ライブ",
-   "en": "Vantelin Dome: ENHYPEN live",
-   "src": "https://www.nagoya-dome.co.jp/enjoy/"
-  },
   {
    "st": "ナゴヤドーム前矢田",
    "from": "2026-12-31",
@@ -111,15 +95,6 @@
   },
   {
    "st": "名城公園",
-   "from": "2026-12-26",
-   "to": "2026-12-27",
-   "time": "14:05",
-   "ja": "IGアリーナ：バスケ 名古屋D 対 大阪",
-   "en": "IG Arena: basketball, Nagoya D vs Osaka",
-   "src": "https://www.ig-arena.jp/events/"
-  },
-  {
-   "st": "名城公園",
    "from": "2026-12-30",
    "time": "14:05",
    "ja": "IGアリーナ：バスケ 名古屋D 対 島根",
@@ -149,14 +124,6 @@
    "ja": "IGアリーナ：Bリーグ オールスター",
    "en": "IG Arena: B.LEAGUE All-Star Weekend",
    "src": "https://www.bleague.jp/news_detail/id=667643"
-  },
-  {
-   "st": "笠寺",
-   "from": "2026-12-26",
-   "time": "17:00",
-   "ja": "日本ガイシホール：マカロニえんぴつ ライブ",
-   "en": "NGK Hall: Macaroni Enpitsu live",
-   "src": "https://www.nespa.or.jp/hall/event/concert.html"
   },
   {
    "st": "笠寺",
@@ -260,38 +227,6 @@
   },
   {
    "st": "金城ふ頭",
-   "from": "2026-12-26",
-   "to": "2026-12-27",
-   "time": "10:00",
-   "ja": "ポートメッセなごや：ミネラルフェスタ",
-   "en": "Port Messe Nagoya: mineral fair",
-   "src": "https://mineralfesta.info/nagoya/"
-  },
-  {
-   "st": "金城ふ頭",
-   "from": "2026-12-26",
-   "time": "17:00",
-   "ja": "ポートメッセなごや：山下智久 ライブ",
-   "en": "Port Messe Nagoya: Tomohisa Yamashita live",
-   "src": "https://tomohisayamashita.com/news/detail/461"
-  },
-  {
-   "st": "金城ふ頭",
-   "from": "2026-12-27",
-   "ja": "ポートメッセなごや：Hazky カーミュージックイベント",
-   "en": "Port Messe Nagoya: Hazky Car Music Event",
-   "src": "https://portmesse.com/events"
-  },
-  {
-   "st": "金城ふ頭",
-   "from": "2026-12-27",
-   "time": "15:00",
-   "ja": "ポートメッセなごや：山下智久 ライブ",
-   "en": "Port Messe Nagoya: Tomohisa Yamashita live",
-   "src": "https://tomohisayamashita.com/news/detail/461"
-  },
-  {
-   "st": "金城ふ頭",
    "from": "2027-01-09",
    "to": "2027-01-10",
    "ja": "ポートメッセなごや：冬スポ!! WINTER SPORTS FESTA",
@@ -313,14 +248,6 @@
    "ja": "ポートメッセなごや：AI・DX総合展",
    "en": "Port Messe Nagoya: AI & DX expo",
    "src": "https://portmesse.com/"
-  },
-  {
-   "st": "ささしまライブ",
-   "from": "2026-12-27",
-   "time": "13:00",
-   "ja": "Zepp Nagoya：TRUST NIGHT 2026",
-   "en": "Zepp Nagoya: TRUST NIGHT 2026",
-   "src": "https://eplus.jp/sf/venue/4500050/events"
   },
   {
    "st": "ささしまライブ",
@@ -426,6 +353,15 @@
    "src": "https://www.kankomie.or.jp/activity/2583"
   },
   {
+   "st": "長島温泉",
+   "from": "2027-01-02",
+   "to": "2027-01-04",
+   "time": "12:00",
+   "ja": "ナガシマスパーランド：新春・大道芸",
+   "en": "Nagashima Spa Land: New Year street performers",
+   "src": "https://www.nagashima-onsen.co.jp/spaland/info/2710161122888.html"
+  },
+  {
    "st": "栄",
    "from": "2026-12-26",
    "to": "2027-02-28",
@@ -446,13 +382,6 @@
    "src": "https://www.sakaepark.co.jp/events/1381/"
   },
   {
-   "st": "豊田市",
-   "from": "2026-12-26",
-   "ja": "豊田スタジアム：とよた元気まつり",
-   "en": "Toyota Stadium: Toyota Genki Festival",
-   "src": "https://www.tourismtoyota.jp/events/calendar/2026-12-01/"
-  },
-  {
    "st": "犬山",
    "from": "2026-12-26",
    "to": "2027-02-28",
@@ -462,8 +391,8 @@
   },
   {
    "st": "犬山",
-   "from": "2026-12-26",
-   "to": "2026-12-27",
+   "from": "2027-01-01",
+   "to": "2027-01-03",
    "time": "17:00",
    "ja": "犬山・善師野：INUYAMA YOI NO MICHI",
    "en": "Inuyama (Zenjino): Yoi no Michi night event",
@@ -471,12 +400,36 @@
   },
   {
    "st": "犬山",
-   "from": "2027-01-01",
+   "from": "2026-09-01",
+   "to": "2027-02-28",
+   "ja": "犬山：犬山串グルメ 2026秋冬",
+   "en": "Inuyama: skewer food fair, autumn-winter",
+   "src": "https://inuyama.gr.jp/event/detail/26/"
+  },
+  {
+   "st": "豊田市",
+   "from": "2026-12-26",
+   "to": "2026-12-28",
+   "ja": "T-FACE：とよた手土産マルシェ",
+   "en": "T-FACE: Toyota local gift market",
+   "src": "https://www.tourismtoyota.jp/events/calendar/2026-12-01/"
+  },
+  {
+   "st": "東山公園",
+   "from": "2027-01-02",
    "to": "2027-01-03",
-   "time": "17:00",
-   "ja": "犬山・善師野：INUYAMA YOI NO MICHI",
-   "en": "Inuyama (Zenjino): Yoi no Michi night event",
-   "src": "https://inuyama.gr.jp/event/detail/30/"
+   "ja": "東山動植物園：ひがしやまのお正月",
+   "en": "Higashiyama Zoo: New Year events",
+   "src": "https://www.higashiyama.city.nagoya.jp/calendar/2026/12/post-2108.html"
+  },
+  {
+   "st": "東山公園",
+   "from": "2027-01-02",
+   "to": "2027-01-03",
+   "time": "14:00",
+   "ja": "東山動植物園：新春アニマルトーク",
+   "en": "Higashiyama Zoo: New Year animal talk",
+   "src": "https://www.higashiyama.city.nagoya.jp/calendar/2026/12/post-2108.html"
   }
  ]
 }
